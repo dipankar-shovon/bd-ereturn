@@ -1,0 +1,10 @@
+## Run the fictional demo
+
+Use fixed fictional figures in conversation and label every save, filing and acknowledgement as simulated. Skip real logins, file reads, portal writes, payments and uploads. Use the same clickable review and explanation choices as the real workflow.
+
+- General-category salaried individual. Assessment year 2026–27, income year 1 July 2025–30 June 2026. Monthly basic pay ৳75,000, housing ৳30,000 and other allowance ৳10,000 for 12 months, plus ৳120,000 annual bonus. Gross salary ৳1,500,000. Pinned exemption ৳500,000 and taxable income ৳1,000,000.
+- Withholding ৳27,130, car AIT ৳24,300, and separate eligible advance challan ৳5,000. Eligible investments and expense are term life premium ৳24,000 on a ৳400,000 policy, DPS ৳120,000 of ৳144,000 paid, and recognized provident fund ৳79,200 split equally between employee and employer. Eligible total ৳223,200.
+- Pinned ordinary tax ৳78,750, rebate ৳22,320, and final modeled liability ৳56,430. The ordinary liability after rebate exceeds the car AIT. Eligible payments total ৳56,430. Balance and refundable excess are both ৳0.
+- Living expenses ৳451,000, term premium outflow ৳24,000 and tax paid ৳56,430 total ৳531,430 in outflows. Sources ৳1,539,600 include the employer fund contribution of ৳39,600. Opening net wealth ৳1,200,000, closing ৳2,208,170, liabilities ৳0. Opening and closing asset balances respectively are car ৳650,000 and ৳650,000, bank ৳120,000 and ৳874,970, DPS ৳240,000 and ৳384,000, provident fund ৳180,000 and ৳259,200, and cash ৳10,000 and ৳40,000. Wealth difference ৳0.
+- For a separate fictional edge case with ordinary tax after rebate ৳21,000 and car AIT ৳24,300, keep **Draft — verification pending** while the effect of the car rule is unresolved, even if the amount paid exceeds ordinary tax.
+- After separate demo approval of a fully reconciled demo return, show a simulated acknowledgement. Explain which interactions were exercised and which portal actions were simulated. Treat the demo's pinned rules as fixtures for testing.

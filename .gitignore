@@ -1,0 +1,12 @@
+/private/
+/tax-documents/
+/local-records/
+.env
+.env.*
+*.pdf
+*.xlsx
+*.xls
+*.csv
+*.har
+*.log
+__pycache__/
