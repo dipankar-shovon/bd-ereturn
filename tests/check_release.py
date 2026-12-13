@@ -16,7 +16,7 @@ assert 0 < len(frontmatter.group(2)) <= 1024
 choice_example = re.search(r"```json\n(.*?)\n```", document, re.S)
 assert choice_example, "Missing Claude choice tool example"
 question = json.loads(choice_example.group(1))["questions"][0]
-assert [option["label"] for option in question["options"]] == ["English", "\u09ac\u09be\u0982\u09b2\u09be"]
+assert [option["label"] for option in question["options"]] == ["English", "Bengali"]
 assert question["multiSelect"] is False
 assert all(option["description"] for option in question["options"])
 assert "AskUserQuestion" in document
@@ -44,7 +44,7 @@ assert opening + sources - outflows == closing == 2_208_170
 
 demo = (skill.parent / "references/demo.md").read_text(encoding="utf-8")
 for amount in (gross, taxable, ordinary, investments, rebate, payments, opening, closing, outflows):
-    assert f"\u09f3{amount:,}" in demo, f"Demo amount changed: {amount:,}"
+    assert f"BDT {amount:,}" in demo, f"Demo amount changed: {amount:,}"
 
 for marker in (
     "before the final review and submission handoff",

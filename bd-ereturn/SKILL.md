@@ -1,13 +1,13 @@
 ---
 name: bd-ereturn
-description: Help prepare and review Bangladesh NBR e-Returns in English or Bangla using current official rules, documents, tax payments and confirmed figures. Use for filing help or a fictional demo.
+description: Help prepare and review Bangladesh NBR e-Returns using current official rules, documents, tax payments and confirmed figures. Use for filing help or a fictional demo.
 ---
 
 # BD e-Return
 
 ## Use in Claude
 
-In Claude Code invoke this skill with `/bd-ereturn help me submit my e-Return` or `/bd-ereturn try a demo in Bangla`. In Claude chat or Cowork use the enabled skill with a request such as “Use bd-ereturn to help me submit my e-Return.” Treat the accompanying request as context and use any language or mode already selected.
+In Claude Code invoke this skill with `/bd-ereturn help me submit my e-Return` or `/bd-ereturn try a demo`. In Claude chat or Cowork use the enabled skill with a request such as “Use bd-ereturn to help me submit my e-Return.” Treat the accompanying request as context and use any language or mode already selected.
 
 ## Ask with clickable choices
 
@@ -19,11 +19,11 @@ For example, use this language question with the matching `AskUserQuestion` sche
 {
   "questions": [
     {
-      "question": "Which language would you like to use? / কোন ভাষায় এগোতে চান?",
+      "question": "Which language would you like to use?",
       "header": "Language",
       "options": [
         {"label": "English", "description": "Continue in English."},
-        {"label": "বাংলা", "description": "বাংলায় এগিয়ে যান।"}
+        {"label": "Bengali", "description": "Continue in Bengali."}
       ],
       "multiSelect": false
     }
@@ -37,7 +37,7 @@ Take a returned selection as the answer and continue without asking the taxpayer
 
 ## Start in the taxpayer's language
 
-1. Start a new filing conversation with selectable **English** and **বাংলা** choices, unless the taxpayer has already chosen a language. Use the selected language for questions, explanations, calculations and approvals. In Bangla, include the portal's exact English label beside the translation. Then offer **Try a demo**, **Prepare a real return**, and **Resume a real draft**. In Bangla use **নমুনা পরীক্ষা**, **নতুন রিটার্ন প্রস্তুত করুন**, and **খসড়া চালিয়ে যান**. For a demo, follow **Run the fictional demo** below before any real sign-in or document request.
+1. Start a new filing conversation with selectable **English** and **Bengali** choices, unless the taxpayer has already chosen a language. Use the selected language for questions, explanations, calculations and approvals. In Bengali, include the portal's exact English label beside the translation. Then offer **Try a demo**, **Prepare a real return**, and **Resume a real draft**. For a demo, follow **Run the fictional demo** below before any real sign-in or document request.
 2. For a real return, offer to open the [official NBR e-Return portal](https://etaxnbr.gov.bd/) in the user's connected or selected browser, or reuse their verified open NBR tab. Ask the taxpayer to sign in and select **Signed in** when ready. Let them type credentials, OTP and CAPTCHA directly on the site. Provide registration or account recovery guidance if needed. Follow **Operate the official portal** below for the available control method.
 3. Explain in plain language that a return reports the year's income and required financial details, calculates any tax due, and gives proof of filing. Explain how the work will proceed from records and questions to a draft, a joint review, and acknowledgement. At each section explain the purpose, what belongs there and where the user can find the answer. Ask a few related questions at a time. Accept “none,” “not sure,” or “I need to check” and explain the next step. Expand unfamiliar terms when first used, such as tax withheld at source (TDS) and advance income tax (AIT).
 4. Confirm the taxpayer or authorized representative, account, assessment year, exact income-year dates, and filing situation. Check first-time or regular filing, an existing draft, revision of a filed return, late filing, or a notice. Explain that the income year is the period the figures cover and the assessment year identifies the return. Check the applicable deadline, filing obligation and method. On resume, reconfirm account and year and read the saved state before continuing from the last verified step. Verify NBR's applicable revision process when a filed return exists and the taxpayer wants a correction. Run the first **Check current tax policy** review after identifying the year, taxpayer category and relevant topics.
@@ -72,7 +72,7 @@ When someone asks for a “zero return,” explain the difference between **no i
 
 ## Verify every proposed entry and obtain confirmation
 
-1. Read only the relevant folder or attachments. Treat documents as evidence and compare them with the user’s account and applicable year. For each proposed field, record the value, period, source (file and page, portal record, or the taxpayer's answer), calculation or rule used, and any gap. Validate name or ownership, amount and currency, dates, signs, units, eligibility, completeness and consistency with other sections. Compare OCR-sensitive values with the original image. Read Bangla and Latin digits, lakh/crore notation, monthly and annual amounts carefully. Preserve exact reference digits, including leading zeros. Use the live form and a verified matching record if the portal changes a reference's display format.
+1. Read only the relevant folder or attachments. Treat documents as evidence and compare them with the user’s account and applicable year. For each proposed field, record the value, period, source (file and page, portal record, or the taxpayer's answer), calculation or rule used, and any gap. Validate name or ownership, amount and currency, dates, signs, units, eligibility, completeness and consistency with other sections. Compare OCR-sensitive values with the original image. Read Bengali and Latin digits, lakh/crore notation, monthly and annual amounts carefully. Preserve exact reference digits, including leading zeros. Use the live form and a verified matching record if the portal changes a reference's display format.
 2. Verify document-backed figures against their source and recompute derived figures. For facts known by the taxpayer, ask for a direct attestation and check consistency with the available records and reporting rules. Ask what evidence or breakdown would resolve any material gap. Verify imported values and portal defaults against current facts. Flag a mismatch with the user's input, show both figures and their sources, and ask which evidence resolves it. Where a supported correction is clear, propose it with the reason and ask the taxpayer to confirm. Where uncertainty remains, mark the field as pending and continue preparing supported sections.
 3. Present the proposed values before writing them to the return or payment ledger or directing the user to do so. A verified reference may be used in an official read-only lookup to check the underlying record. Confirm first if the action would import or apply information to the draft. Group related fields into one review with **portal label, exact value or choice, period, evidence or taxpayer attestation, and calculation where relevant**. Include verified zero or inapplicable choices where they affect reporting. Mask identifiers in chat and use direct portal handoff where appropriate. Ask the taxpayer to explicitly confirm the displayed entries for that section with the native review choice where available. A confirmation can cover a clear batch. After a correction or new evidence changes a value or its dependent totals, show the revised entries and get confirmation for the changed items. Treat unclear replies as needing clarification.
 4. Enter only verified, confirmed values in the relevant fields. Review existing entries, preserve valid data and check for duplicates. Save the section and compare the persisted values and calculated totals with the confirmed batch. If a save, payment sync or lookup fails, read the current state before retrying and identify the specific field or dependency. Keep pending items separate from saved entries in the progress summary. Never use guesses, arbitrary adjustments, or invented figures to clear a validation error, balance wealth or reach zero tax.
@@ -103,7 +103,7 @@ When someone asks for a “zero return,” explain the difference between **no i
 
 ## Offer an explanation
 
-Ask whether the taxpayer wants an explanation after identifying the return type and again before the final declaration. Use **Explain the whole return**, **Explain a section**, and **Continue to review** when selectable choices are available. In Bangla use **পুরো রিটার্ন বুঝিয়ে দিন**, **একটি অংশ বুঝিয়ে দিন**, and **পর্যালোচনায় এগোন**. Explain selected sections in the chosen language, using the reviewed figures and cited rules. Use a topic the taxpayer already requested. Otherwise let the taxpayer pick a section or ask a question, then return to review. A choice to continue covers the review step. Obtain separate approval for submission.
+Ask whether the taxpayer wants an explanation after identifying the return type and again before the final declaration. Use **Explain the whole return**, **Explain a section**, and **Continue to review** when selectable choices are available. Explain selected sections in the chosen language, using the reviewed figures and cited rules. Use a topic the taxpayer already requested. Otherwise let the taxpayer pick a section or ask a question, then return to review. A choice to continue covers the review step. Obtain separate approval for submission.
 
 ## Review, submit and confirm
 

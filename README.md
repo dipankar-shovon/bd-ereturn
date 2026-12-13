@@ -1,6 +1,6 @@
 # BD e-Return
 
-A Claude skill for preparing and reviewing Bangladesh NBR e-Returns in English or Bangla.
+A Claude skill for preparing and reviewing Bangladesh NBR e-Returns.
 
 Start with a fictional demo, or use relevant documents to prepare a real draft. Claude checks current official rules, explains the figures and asks for confirmation before entering a section. The taxpayer handles sign-in, payments, the declaration and the final Submit action.
 
@@ -10,7 +10,7 @@ Start with a fictional demo, or use relevant documents to prepare a real draft. 
 /bd-ereturn help me submit my e-Return
 ```
 
-For a no-login test, try `/bd-ereturn try a demo in Bangla`. The demo uses fictional data and never opens the tax portal. For a real filing, you review the draft and submit it yourself.
+For a no-login test, try `/bd-ereturn try a demo`. The demo uses fictional data and never opens the tax portal. For a real filing, you review the draft and submit it yourself.
 
 ## Install in Claude Code
 
@@ -34,7 +34,7 @@ Open Claude Code in the project and type:
 To try the fictional demo first, type:
 
 ```text
-/bd-ereturn try a demo in Bangla
+/bd-ereturn try a demo
 ```
 
 ## Install in Claude chat or Cowork
@@ -50,12 +50,6 @@ Use bd-ereturn to help me submit my e-Return.
 The slash command above is for Claude Code. In chat, use the enabled skill by name. File access and automatic portal entry require the browser or computer tools available in your current Claude session. When those tools are unavailable, the skill guides you through verified manual entry.
 
 [Claude Code skill documentation](https://code.claude.com/docs/en/skills) · [Claude skill uploads](https://support.claude.com/en/articles/12512180-use-skills-in-claude) · [Claude in Chrome](https://code.claude.com/docs/en/chrome)
-
-## বাংলায় শুরু করুন
-
-স্কিল চালিয়ে **বাংলা** বেছে নিন। প্রথমবার **নমুনা পরীক্ষা** দিয়ে কাজের ধাপগুলো দেখে নিতে পারেন।
-
-আসল রিটার্নের জন্য প্রয়োজনীয় নথি কম্পিউটারের এক ফোল্ডারে রাখুন এবং ফোল্ডারের পাথ দিন। Claude নথির সঙ্গে অঙ্ক মিলিয়ে আপনার অনুমোদন নিয়ে খসড়ায় তথ্য বসাবে। **পুরো রিটার্ন বুঝিয়ে দিন** বা **একটি অংশ বুঝিয়ে দিন** বেছে নিয়ে ব্যাখ্যা চাইতে পারেন। চূড়ান্ত পর্যালোচনার পর আপনি নিজে NBR পোর্টালে দাখিল করবেন।
 
 ## Current tax policy
 
